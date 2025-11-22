@@ -1,0 +1,2 @@
+# Starify
+Artist booking platform
